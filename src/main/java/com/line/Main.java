@@ -160,7 +160,7 @@ public class Main {
                     scan.nextLine();
                     int studentIndex = searchStudentById(students,studentId);
                     if(studentIndex >= 0){
-                        System.out.println("Student found !! ->(" +students[studentIndex].getName() + ") " );
+                        System.out.println("Student found !! -> (" +students[studentIndex].getName() + ") " );
                         System.out.print("Enter math grade to update: ");
                         students[studentIndex].setMathGrade(scan.nextDouble());
                         scan.nextLine();
